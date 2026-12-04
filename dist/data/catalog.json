@@ -178,10 +178,10 @@
       "region_name": "Semarang",
       "description": "Lumpia goreng berisi rebung, udang, dan ayam yang dibalut kulit tipis renyah. Disajikan dengan saus kental manis-gurih khas Semarang.",
       "price": 15000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "lumpia-semarang.jpg",
+      "image_url": "uploads/products/lumpia-semarang.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/lumpia-semarang.jpg"
       ],
       "umkm_name": "Lumpia Mbak Lin",
       "contact": "0812-3456-0001",
@@ -197,10 +197,10 @@
       "region_name": "Semarang",
       "description": "Ikan bandeng yang dimasak bertekanan sehingga durinya lunak dan bisa dimakan utuh. Bumbu bawang putih meresap sampai ke dalam daging.",
       "price": 55000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "bandeng-presto.jpg",
+      "image_url": "uploads/products/bandeng-presto.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/bandeng-presto.jpg"
       ],
       "umkm_name": "Bandeng Juwana Elrina",
       "contact": "0812-3456-0002",
@@ -216,10 +216,10 @@
       "region_name": "Semarang",
       "description": "Kue panggang dari kelapa parut dan tepung ketan dengan rasa manis legit. Oleh-oleh klasik Semarang dengan tekstur kenyal dan tepi kecokelatan.",
       "price": 25000,
-      "image": null,
-      "image_url": "assets/images/cat-6.svg",
+      "image": "wingko-babat.jpg",
+      "image_url": "uploads/products/wingko-babat.jpg",
       "gallery": [
-        "assets/images/cat-6.svg"
+        "uploads/products/wingko-babat.jpg"
       ],
       "umkm_name": "Wingko Babat Cap Kereta Api",
       "contact": "0812-3456-0003",
@@ -235,10 +235,10 @@
       "region_name": "Surakarta (Solo)",
       "description": "Pancake tradisional dari tepung beras dan santan yang dimasak di atas tungku tanah liat. Disajikan dengan kuah santan manis atau taburan cokelat dan keju.",
       "price": 12000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "serabi-solo.jpg",
+      "image_url": "uploads/products/serabi-solo.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/serabi-solo.jpg"
       ],
       "umkm_name": "Serabi Notosuman",
       "contact": "0812-3456-0004",
@@ -254,10 +254,10 @@
       "region_name": "Surakarta (Solo)",
       "description": "Kain batik tulis klasik Solo dengan warna cokelat sogan dan motif parang atau sidomukti. Dikerjakan manual dalam waktu beberapa minggu.",
       "price": 275000,
-      "image": null,
-      "image_url": "assets/images/cat-2.svg",
+      "image": "batik-solo-sogan-tulis.jpg",
+      "image_url": "uploads/products/batik-solo-sogan-tulis.jpg",
       "gallery": [
-        "assets/images/cat-2.svg"
+        "uploads/products/batik-solo-sogan-tulis.jpg"
       ],
       "umkm_name": "Batik Kauman Sekar Jati",
       "contact": "0812-3456-0005",
@@ -273,10 +273,10 @@
       "region_name": "Surakarta (Solo)",
       "description": "Kerak nasi yang dijemur lalu digoreng hingga renyah, ditaburi gula merah dan wijen. Camilan gurih-manis untuk teman minum teh.",
       "price": 20000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "intip-solo.jpg",
+      "image_url": "uploads/products/intip-solo.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/intip-solo.jpg"
       ],
       "umkm_name": "Intip Bu Warni",
       "contact": "0812-3456-0006",
@@ -292,10 +292,10 @@
       "region_name": "Boyolali",
       "description": "Susu sapi segar dari peternak lereng Merapi dan Merbabu yang dipasteurisasi. Tersedia dalam botol 500 ml, rasa original dan cokelat.",
       "price": 18000,
-      "image": null,
-      "image_url": "assets/images/cat-5.svg",
+      "image": "susu-segar-boyolali.jpg",
+      "image_url": "uploads/products/susu-segar-boyolali.jpg",
       "gallery": [
-        "assets/images/cat-5.svg"
+        "uploads/products/susu-segar-boyolali.jpg"
       ],
       "umkm_name": "KUD Mojosongo",
       "contact": "0812-3456-0007",
@@ -311,10 +311,10 @@
       "region_name": "Boyolali",
       "description": "Abon dari daging sapi pilihan yang digoreng dengan bumbu rempah hingga berserat halus. Cocok untuk lauk nasi, bubur, atau isian roti.",
       "price": 85000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "abon-sapi-boyolali.jpg",
+      "image_url": "uploads/products/abon-sapi-boyolali.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/abon-sapi-boyolali.jpg"
       ],
       "umkm_name": "Abon Sapi Sari Rasa",
       "contact": "0812-3456-0008",
@@ -330,10 +330,10 @@
       "region_name": "Boyolali",
       "description": "Kerupuk kulit sapi yang diolah dan digoreng hingga mengembang renyah. Lauk pendamping gudeg, soto, dan nasi liwet.",
       "price": 22000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "kerupuk-rambak-boyolali.jpg",
+      "image_url": "uploads/products/kerupuk-rambak-boyolali.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/kerupuk-rambak-boyolali.jpg"
       ],
       "umkm_name": "Rambak Karya Mandiri",
       "contact": "0812-3456-0009",
@@ -349,10 +349,10 @@
       "region_name": "Kudus",
       "description": "Dodol khas Kudus dari tepung ketan, gula, dan santan yang diaduk berjam-jam. Teksturnya lembut, kenyal, dan tahan lama.",
       "price": 30000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "jenang-kudus.jpg",
+      "image_url": "uploads/products/jenang-kudus.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/jenang-kudus.jpg"
       ],
       "umkm_name": "Jenang Mubarok",
       "contact": "0812-3456-0010",
@@ -368,10 +368,10 @@
       "region_name": "Kudus",
       "description": "Bumbu instan soto Kudus yang berkuah bening dengan aroma bawang putih dan serai. Menu klasik yang dulu memakai daging kerbau.",
       "price": 28000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "bumbu-soto-kudus.jpg",
+      "image_url": "uploads/products/bumbu-soto-kudus.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/bumbu-soto-kudus.jpg"
       ],
       "umkm_name": "Dapur Menara Kudus",
       "contact": "0812-3456-0011",
@@ -387,10 +387,10 @@
       "region_name": "Jepara",
       "description": "Panel relief dari kayu jati dengan motif flora yang diukir tangan oleh pengrajin Mulyoharjo. Cocok untuk hiasan dinding ruang tamu.",
       "price": 750000,
-      "image": null,
-      "image_url": "assets/images/cat-3.svg",
+      "image": "relief-ukir-kayu-jepara.jpg",
+      "image_url": "uploads/products/relief-ukir-kayu-jepara.jpg",
       "gallery": [
-        "assets/images/cat-3.svg"
+        "uploads/products/relief-ukir-kayu-jepara.jpg"
       ],
       "umkm_name": "Sanggar Ukir Mulyoharjo",
       "contact": "0812-3456-0012",
@@ -406,10 +406,10 @@
       "region_name": "Jepara",
       "description": "Kursi kayu jati dengan sandaran berukir dan finishing natural. Konstruksi sambungan kokoh dan dirancang untuk puluhan tahun pemakaian.",
       "price": 2500000,
-      "image": null,
-      "image_url": "assets/images/cat-3.svg",
+      "image": "kursi-jati-ukir-jepara.jpg",
+      "image_url": "uploads/products/kursi-jati-ukir-jepara.jpg",
       "gallery": [
-        "assets/images/cat-3.svg"
+        "uploads/products/kursi-jati-ukir-jepara.jpg"
       ],
       "umkm_name": "UD Jati Mulia Jepara",
       "contact": "0812-3456-0013",
@@ -425,10 +425,10 @@
       "region_name": "Pekalongan",
       "description": "Batik tulis dengan motif geometris jlamprang yang dipengaruhi budaya India dan Arab. Warnanya cerah khas pesisir.",
       "price": 320000,
-      "image": null,
-      "image_url": "assets/images/cat-2.svg",
+      "image": "batik-pekalongan-jlamprang.jpg",
+      "image_url": "uploads/products/batik-pekalongan-jlamprang.jpg",
       "gallery": [
-        "assets/images/cat-2.svg"
+        "uploads/products/batik-pekalongan-jlamprang.jpg"
       ],
       "umkm_name": "Batik Oey Soe Tjoen",
       "contact": "0812-3456-0014",
@@ -444,10 +444,10 @@
       "region_name": "Pekalongan",
       "description": "Syal sutra berbatik cap dengan motif buketan yang lembut. Ringan dipakai sehari-hari maupun acara formal.",
       "price": 145000,
-      "image": null,
-      "image_url": "assets/images/cat-4.svg",
+      "image": "syal-batik-pesisir-pekalongan.jpg",
+      "image_url": "uploads/products/syal-batik-pesisir-pekalongan.jpg",
       "gallery": [
-        "assets/images/cat-4.svg"
+        "uploads/products/syal-batik-pesisir-pekalongan.jpg"
       ],
       "umkm_name": "Rumah Batik Kedungwuni",
       "contact": "0812-3456-0015",
@@ -463,10 +463,10 @@
       "region_name": "Tegal",
       "description": "Teh melati tubruk khas Tegal yang diseduh dalam poci tanah liat dan diminum dengan gula batu. Aromanya wangi dan rasa sepatnya khas.",
       "price": 35000,
-      "image": null,
-      "image_url": "assets/images/cat-5.svg",
+      "image": "teh-poci-tegal.jpg",
+      "image_url": "uploads/products/teh-poci-tegal.jpg",
       "gallery": [
-        "assets/images/cat-5.svg"
+        "uploads/products/teh-poci-tegal.jpg"
       ],
       "umkm_name": "Teh Poci Slawi Jaya",
       "contact": "0812-3456-0016",
@@ -482,10 +482,10 @@
       "region_name": "Tegal",
       "description": "Tahu isi aci (tepung kanji) yang digoreng garing lalu dimakan dengan cabai rawit. Dijual dalam kemasan beku siap goreng.",
       "price": 25000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "tahu-aci-tegal.jpg",
+      "image_url": "uploads/products/tahu-aci-tegal.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/tahu-aci-tegal.jpg"
       ],
       "umkm_name": "Tahu Aci Bu Sari",
       "contact": "0812-3456-0017",
@@ -501,10 +501,10 @@
       "region_name": "Banyumas",
       "description": "Getuk singkong yang digoreng dengan gula kelapa sehingga manis dan legit. Oleh-oleh khas Sokaraja yang sudah ada sejak 1918.",
       "price": 30000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "getuk-goreng-sokaraja.jpg",
+      "image_url": "uploads/products/getuk-goreng-sokaraja.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/getuk-goreng-sokaraja.jpg"
       ],
       "umkm_name": "Getuk Goreng Haji Tohirin",
       "contact": "0812-3456-0018",
@@ -520,10 +520,10 @@
       "region_name": "Banyumas",
       "description": "Kue berbentuk bulat pipih berisi gula merah dan bawang goreng, dipanggang di tungku tanah liat. Rasa manis-gurih khas Banyumas.",
       "price": 20000,
-      "image": null,
-      "image_url": "assets/images/cat-6.svg",
+      "image": "nopia-banyumas.jpg",
+      "image_url": "uploads/products/nopia-banyumas.jpg",
       "gallery": [
-        "assets/images/cat-6.svg"
+        "uploads/products/nopia-banyumas.jpg"
       ],
       "umkm_name": "Nopia Mino Rahayu",
       "contact": "0812-3456-0019",
@@ -539,10 +539,10 @@
       "region_name": "Banyumas",
       "description": "Batik tulis bermotif Jonasan dan Lumbon dengan warna cokelat tua khas Banyumas. Setiap lembar memiliki karakter motif yang unik.",
       "price": 260000,
-      "image": null,
-      "image_url": "assets/images/cat-2.svg",
+      "image": "batik-banyumasan-tulis.jpg",
+      "image_url": "uploads/products/batik-banyumasan-tulis.jpg",
       "gallery": [
-        "assets/images/cat-2.svg"
+        "uploads/products/batik-banyumasan-tulis.jpg"
       ],
       "umkm_name": "Batik Hadipriyanto",
       "contact": "0812-3456-0020",
@@ -558,10 +558,10 @@
       "region_name": "Magelang",
       "description": "Biji kopi robusta dari perbukitan Menoreh yang disangrai medium. Karakternya pekat dengan sentuhan cokelat dan kacang.",
       "price": 65000,
-      "image": null,
-      "image_url": "assets/images/cat-5.svg",
+      "image": "kopi-robusta-menoreh.jpg",
+      "image_url": "uploads/products/kopi-robusta-menoreh.jpg",
       "gallery": [
-        "assets/images/cat-5.svg"
+        "uploads/products/kopi-robusta-menoreh.jpg"
       ],
       "umkm_name": "Kopi Menoreh Sejahtera",
       "contact": "0812-3456-0021",
@@ -577,10 +577,10 @@
       "region_name": "Magelang",
       "description": "Miniatur Candi Borobudur dari batu andesit hasil olahan pengrajin Magelang. Cenderamata bernilai sejarah untuk pajangan meja.",
       "price": 95000,
-      "image": null,
-      "image_url": "assets/images/cat-6.svg",
+      "image": "miniatur-candi-borobudur.jpg",
+      "image_url": "uploads/products/miniatur-candi-borobudur.jpg",
       "gallery": [
-        "assets/images/cat-6.svg"
+        "uploads/products/miniatur-candi-borobudur.jpg"
       ],
       "umkm_name": "Kriya Mendut Magelang",
       "contact": "0812-3456-0022",
@@ -596,10 +596,10 @@
       "region_name": "Klaten",
       "description": "Kendi dan pot gerabah tanah liat dari Bayat yang dibentuk dengan teknik putar tradisional. Dibakar dengan suhu tinggi sehingga awet.",
       "price": 85000,
-      "image": null,
-      "image_url": "assets/images/cat-3.svg",
+      "image": "gerabah-bayat-klaten.jpg",
+      "image_url": "uploads/products/gerabah-bayat-klaten.jpg",
       "gallery": [
-        "assets/images/cat-3.svg"
+        "uploads/products/gerabah-bayat-klaten.jpg"
       ],
       "umkm_name": "Sentra Gerabah Pagerjurang",
       "contact": "0812-3456-0023",
@@ -615,10 +615,10 @@
       "region_name": "Klaten",
       "description": "Kain tenun bergaris khas Pedan yang dikerjakan dengan alat tenun bukan mesin (ATBM). Nyaman dipakai sebagai kemeja, rompi, atau taplak.",
       "price": 180000,
-      "image": null,
-      "image_url": "assets/images/cat-4.svg",
+      "image": "lurik-klaten-pedan.jpg",
+      "image_url": "uploads/products/lurik-klaten-pedan.jpg",
       "gallery": [
-        "assets/images/cat-4.svg"
+        "uploads/products/lurik-klaten-pedan.jpg"
       ],
       "umkm_name": "Tenun Lurik Pedan",
       "contact": "0812-3456-0024",
@@ -634,10 +634,10 @@
       "region_name": "Demak",
       "description": "Belut sawah yang diiris tipis dan digoreng garing dengan bumbu bawang dan ketumbar. Camilan gurih untuk teman nasi atau santai.",
       "price": 45000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "belut-goreng-demak.jpg",
+      "image_url": "uploads/products/belut-goreng-demak.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/belut-goreng-demak.jpg"
       ],
       "umkm_name": "Belut Renyah Mranggen",
       "contact": "0812-3456-0025",
@@ -653,10 +653,10 @@
       "region_name": "Pati",
       "description": "Batik tulis Bakaran dengan latar hitam pekat dan motif burung serta bunga. Pewarnaan alami dari tanaman setempat.",
       "price": 295000,
-      "image": null,
-      "image_url": "assets/images/cat-2.svg",
+      "image": "batik-tulis-bakaran-pati.jpg",
+      "image_url": "uploads/products/batik-tulis-bakaran-pati.jpg",
       "gallery": [
-        "assets/images/cat-2.svg"
+        "uploads/products/batik-tulis-bakaran-pati.jpg"
       ],
       "umkm_name": "Batik Bakaran Juwana",
       "contact": "0812-3456-0026",
@@ -672,10 +672,10 @@
       "region_name": "Rembang",
       "description": "Batik tulis Lasem dengan warna merah 'getih pitik' dan unsur motif Tionghoa-Jawa. Salah satu batik pesisir paling dicari kolektor.",
       "price": 350000,
-      "image": null,
-      "image_url": "assets/images/cat-2.svg",
+      "image": "batik-lasem-getih-pitik.jpg",
+      "image_url": "uploads/products/batik-lasem-getih-pitik.jpg",
       "gallery": [
-        "assets/images/cat-2.svg"
+        "uploads/products/batik-lasem-getih-pitik.jpg"
       ],
       "umkm_name": "Batik Lasem Maranatha",
       "contact": "0812-3456-0027",
@@ -691,10 +691,10 @@
       "region_name": "Wonogiri",
       "description": "Tiwul dari singkong olahan yang tinggal dikukus, dengan taburan kelapa parut dan gula merah. Makanan pokok masa lalu yang kembali digemari.",
       "price": 18000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "tiwul-instan-wonogiri.jpg",
+      "image_url": "uploads/products/tiwul-instan-wonogiri.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/tiwul-instan-wonogiri.jpg"
       ],
       "umkm_name": "Tiwul Sari Gunung",
       "contact": "0812-3456-0028",
