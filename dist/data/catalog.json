@@ -805,10 +805,10 @@
       "region_name": "Surakarta (Solo)",
       "description": "Penutup kepala pria tradisional Jawa bergaya Solo dengan batik halus pada kain dasarnya. Dibuat dengan jahitan rapi dan nyaman dipakai.",
       "price": 120000,
-      "image": null,
-      "image_url": "assets/images/cat-4.svg",
+      "image": "blangkon-solo.jpg",
+      "image_url": "uploads/products/blangkon-solo.jpg",
       "gallery": [
-        "assets/images/cat-4.svg"
+        "uploads/products/blangkon-solo.jpg"
       ],
       "umkm_name": "Blangkon Pak Darto",
       "contact": "0812-3456-0034",
