@@ -42,128 +42,128 @@
       "id": 1,
       "region_name": "Semarang",
       "description": "Ibu kota Jawa Tengah yang menggabungkan warisan Tionghoa, Jawa, dan kolonial dalam kuliner khas seperti lumpia dan bandeng presto.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "semarang.jpg",
+      "image_url": "uploads/regions/semarang.jpg",
       "total": 3
     },
     {
       "id": 2,
       "region_name": "Surakarta (Solo)",
       "description": "Kota budaya dengan keraton, batik sogan, dan jajanan klasik seperti serabi dan intip.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "surakarta-solo.jpg",
+      "image_url": "uploads/regions/surakarta-solo.jpg",
       "total": 4
     },
     {
       "id": 3,
       "region_name": "Boyolali",
       "description": "Sentra peternakan sapi perah di lereng Merapi-Merbabu, terkenal dengan susu segar dan olahan daging sapi.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "boyolali.jpg",
+      "image_url": "uploads/regions/boyolali.jpg",
       "total": 3
     },
     {
       "id": 4,
       "region_name": "Kudus",
       "description": "Kota Kretek dengan tradisi kuliner kuat: jenang dan soto Kudus.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "kudus.jpg",
+      "image_url": "uploads/regions/kudus.jpg",
       "total": 2
     },
     {
       "id": 5,
       "region_name": "Jepara",
       "description": "Kota ukir yang mendunia, pusat kerajinan dan mebel kayu jati.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "jepara.jpg",
+      "image_url": "uploads/regions/jepara.jpg",
       "total": 2
     },
     {
       "id": 6,
       "region_name": "Pekalongan",
       "description": "Kota Batik dengan motif pesisir yang berwarna cerah dan kaya pengaruh budaya.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "pekalongan.jpg",
+      "image_url": "uploads/regions/pekalongan.jpg",
       "total": 2
     },
     {
       "id": 7,
       "region_name": "Tegal",
       "description": "Kota di pesisir utara yang dikenal dengan budaya minum teh poci dan kuliner tahu aci.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "tegal.jpg",
+      "image_url": "uploads/regions/tegal.jpg",
       "total": 2
     },
     {
       "id": 8,
       "region_name": "Banyumas",
       "description": "Wilayah Banyumasan dengan kuliner khas Sokaraja dan batik bermotif khas.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "banyumas.jpg",
+      "image_url": "uploads/regions/banyumas.jpg",
       "total": 3
     },
     {
       "id": 9,
       "region_name": "Magelang",
       "description": "Kota di kaki Borobudur dengan kopi dataran tinggi dan cenderamata bertema candi.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "magelang.jpg",
+      "image_url": "uploads/regions/magelang.jpg",
       "total": 2
     },
     {
       "id": 10,
       "region_name": "Klaten",
       "description": "Pusat kerajinan gerabah Bayat dan tenun lurik Pedan.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "klaten.jpg",
+      "image_url": "uploads/regions/klaten.jpg",
       "total": 2
     },
     {
       "id": 11,
       "region_name": "Demak",
       "description": "Kota Wali di pesisir utara dengan olahan hasil sawah dan sungai.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "demak.jpg",
+      "image_url": "uploads/regions/demak.jpg",
       "total": 1
     },
     {
       "id": 12,
       "region_name": "Pati",
       "description": "Wilayah pesisir dengan sentra batik tulis Bakaran di Juwana.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "pati.jpg",
+      "image_url": "uploads/regions/pati.jpg",
       "total": 1
     },
     {
       "id": 13,
       "region_name": "Rembang",
       "description": "Rumah batik Lasem yang terkenal dengan warna merah 'getih pitik'.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "rembang.jpg",
+      "image_url": "uploads/regions/rembang.jpg",
       "total": 1
     },
     {
       "id": 14,
       "region_name": "Wonogiri",
       "description": "Penghasil jambu mete dan olahan singkong seperti tiwul di wilayah selatan.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "wonogiri.jpg",
+      "image_url": "uploads/regions/wonogiri.jpg",
       "total": 2
     },
     {
       "id": 15,
       "region_name": "Banjarnegara",
       "description": "Daerah pegunungan penghasil salak dan minuman dawet ayu yang segar.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "banjarnegara.jpg",
+      "image_url": "uploads/regions/banjarnegara.jpg",
       "total": 2
     },
     {
       "id": 16,
       "region_name": "Wonosobo",
       "description": "Dataran tinggi Dieng dengan carica, mie ongklok, dan hawa sejuk.",
-      "image": null,
-      "image_url": "assets/images/region.svg",
+      "image": "wonosobo.jpg",
+      "image_url": "uploads/regions/wonosobo.jpg",
       "total": 2
     }
   ],

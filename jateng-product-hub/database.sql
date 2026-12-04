@@ -76,22 +76,22 @@ INSERT INTO categories (id, category_name, description) VALUES
 (6, 'Traditional Souvenirs', 'Oleh-oleh dan cenderamata khas yang mudah dibawa pulang.');
 
 INSERT INTO regions (id, region_name, description, image) VALUES
-(1, 'Semarang', 'Ibu kota Jawa Tengah yang menggabungkan warisan Tionghoa, Jawa, dan kolonial dalam kuliner khas seperti lumpia dan bandeng presto.', NULL),
-(2, 'Surakarta (Solo)', 'Kota budaya dengan keraton, batik sogan, dan jajanan klasik seperti serabi dan intip.', NULL),
-(3, 'Boyolali', 'Sentra peternakan sapi perah di lereng Merapi-Merbabu, terkenal dengan susu segar dan olahan daging sapi.', NULL),
-(4, 'Kudus', 'Kota Kretek dengan tradisi kuliner kuat: jenang dan soto Kudus.', NULL),
-(5, 'Jepara', 'Kota ukir yang mendunia, pusat kerajinan dan mebel kayu jati.', NULL),
-(6, 'Pekalongan', 'Kota Batik dengan motif pesisir yang berwarna cerah dan kaya pengaruh budaya.', NULL),
-(7, 'Tegal', 'Kota di pesisir utara yang dikenal dengan budaya minum teh poci dan kuliner tahu aci.', NULL),
-(8, 'Banyumas', 'Wilayah Banyumasan dengan kuliner khas Sokaraja dan batik bermotif khas.', NULL),
-(9, 'Magelang', 'Kota di kaki Borobudur dengan kopi dataran tinggi dan cenderamata bertema candi.', NULL),
-(10, 'Klaten', 'Pusat kerajinan gerabah Bayat dan tenun lurik Pedan.', NULL),
-(11, 'Demak', 'Kota Wali di pesisir utara dengan olahan hasil sawah dan sungai.', NULL),
-(12, 'Pati', 'Wilayah pesisir dengan sentra batik tulis Bakaran di Juwana.', NULL),
-(13, 'Rembang', 'Rumah batik Lasem yang terkenal dengan warna merah ''getih pitik''.', NULL),
-(14, 'Wonogiri', 'Penghasil jambu mete dan olahan singkong seperti tiwul di wilayah selatan.', NULL),
-(15, 'Banjarnegara', 'Daerah pegunungan penghasil salak dan minuman dawet ayu yang segar.', NULL),
-(16, 'Wonosobo', 'Dataran tinggi Dieng dengan carica, mie ongklok, dan hawa sejuk.', NULL);
+(1, 'Semarang', 'Ibu kota Jawa Tengah yang menggabungkan warisan Tionghoa, Jawa, dan kolonial dalam kuliner khas seperti lumpia dan bandeng presto.', 'semarang.jpg'),
+(2, 'Surakarta (Solo)', 'Kota budaya dengan keraton, batik sogan, dan jajanan klasik seperti serabi dan intip.', 'surakarta-solo.jpg'),
+(3, 'Boyolali', 'Sentra peternakan sapi perah di lereng Merapi-Merbabu, terkenal dengan susu segar dan olahan daging sapi.', 'boyolali.jpg'),
+(4, 'Kudus', 'Kota Kretek dengan tradisi kuliner kuat: jenang dan soto Kudus.', 'kudus.jpg'),
+(5, 'Jepara', 'Kota ukir yang mendunia, pusat kerajinan dan mebel kayu jati.', 'jepara.jpg'),
+(6, 'Pekalongan', 'Kota Batik dengan motif pesisir yang berwarna cerah dan kaya pengaruh budaya.', 'pekalongan.jpg'),
+(7, 'Tegal', 'Kota di pesisir utara yang dikenal dengan budaya minum teh poci dan kuliner tahu aci.', 'tegal.jpg'),
+(8, 'Banyumas', 'Wilayah Banyumasan dengan kuliner khas Sokaraja dan batik bermotif khas.', 'banyumas.jpg'),
+(9, 'Magelang', 'Kota di kaki Borobudur dengan kopi dataran tinggi dan cenderamata bertema candi.', 'magelang.jpg'),
+(10, 'Klaten', 'Pusat kerajinan gerabah Bayat dan tenun lurik Pedan.', 'klaten.jpg'),
+(11, 'Demak', 'Kota Wali di pesisir utara dengan olahan hasil sawah dan sungai.', 'demak.jpg'),
+(12, 'Pati', 'Wilayah pesisir dengan sentra batik tulis Bakaran di Juwana.', 'pati.jpg'),
+(13, 'Rembang', 'Rumah batik Lasem yang terkenal dengan warna merah ''getih pitik''.', 'rembang.jpg'),
+(14, 'Wonogiri', 'Penghasil jambu mete dan olahan singkong seperti tiwul di wilayah selatan.', 'wonogiri.jpg'),
+(15, 'Banjarnegara', 'Daerah pegunungan penghasil salak dan minuman dawet ayu yang segar.', 'banjarnegara.jpg'),
+(16, 'Wonosobo', 'Dataran tinggi Dieng dengan carica, mie ongklok, dan hawa sejuk.', 'wonosobo.jpg');
 
 -- Semua produk memiliki foto di uploads/products/. Unggah foto baru lewat Admin > Produk.
 INSERT INTO products (product_name, slug, category_id, region_id, description, price, image, umkm_name, contact, stock) VALUES
