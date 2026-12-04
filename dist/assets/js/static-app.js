@@ -227,6 +227,7 @@
     }
     document.title = p.product_name + ' | Jateng Product Hub';
     const order = contactLink(p.contact);
+    const gallery = Array.isArray(p.gallery) && p.gallery.length ? p.gallery : [p.image_url];
     const related = data.products.filter((x) => x.region_id === p.region_id && x.id !== p.id).slice(0, 3);
     root.innerHTML = `
       <section class="page-head"><div class="container">
@@ -235,7 +236,8 @@
       </div></section>
       <section class="section"><div class="container detail">
         <div>
-          <div class="gallery-main"><img id="gallery-main" src="${esc(p.image_url)}" alt="${esc(p.product_name)}" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></div>
+          <div class="gallery-main"><img id="gallery-main" src="${esc(gallery[0])}" alt="${esc(p.product_name)}" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></div>
+          ${gallery.length > 1 ? `<div class="thumbs">${gallery.map((g, i) => `<button type="button" class="${i === 0 ? 'active' : ''}" data-src="${esc(g)}" aria-label="Foto ${i + 1}"><img src="${esc(g)}" alt="" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></button>`).join('')}</div>` : ''}
         </div>
         <div>
           <div class="tags">
@@ -259,5 +261,12 @@
         <div class="section-head"><h2>Produk lain dari ${esc(p.region_name)}</h2></div>
         <div class="grid grid-3">${related.map(renderCard).join('')}</div>
       </div></section>` : ''}`;
+    const mainImg = $('#gallery-main');
+    const thumbBtns = root.querySelectorAll('.thumbs button');
+    thumbBtns.forEach((btn) => btn.addEventListener('click', () => {
+      if (mainImg) mainImg.src = btn.dataset.src;
+      thumbBtns.forEach((x) => x.classList.remove('active'));
+      btn.classList.add('active');
+    }));
   };
 })();

@@ -110,22 +110,70 @@ function copyDir(src, dest, { ignore = [] } = {}) {
   }
 }
 
-function productImageUrl(p) {
-  if (p.image) {
-    if (/^https?:\/\//i.test(p.image)) return p.image;
-    const localUpload = path.join(SRC_DIR, 'uploads', 'products', p.image);
-    if (fs.existsSync(localUpload)) return 'uploads/products/' + encodeURIComponent(p.image);
-  }
-  const cid = Number(p.category_id);
-  const idx = cid >= 1 && cid <= 6 ? cid : 0;
-  return `assets/images/cat-${idx}.svg`;
+function slugify(text) {
+  return String(text ?? '')
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
 }
 
-function regionImageUrl(r) {
+const IMAGE_EXT_RE = /\.(jpe?g|png|webp)$/i;
+
+function listImageFiles(dir) {
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir, { withFileTypes: true })
+    .filter((entry) => entry.isFile() && IMAGE_EXT_RE.test(entry.name))
+    .map((entry) => entry.name)
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+}
+
+function findAutoImage(files, baseSlug) {
+  const target = baseSlug.toLowerCase();
+  const match = files.find((name) => name.replace(IMAGE_EXT_RE, '').toLowerCase() === target);
+  return match || null;
+}
+
+function productGallery(p, productFiles) {
+  const gallery = [];
+  if (p.image) {
+    if (/^https?:\/\//i.test(p.image)) gallery.push(p.image);
+    else if (fs.existsSync(path.join(SRC_DIR, 'uploads', 'products', p.image))) {
+      gallery.push('uploads/products/' + encodeURIComponent(p.image));
+    }
+  }
+  const slug = String(p.slug || '').toLowerCase();
+  if (gallery.length === 0 && slug) {
+    const mainMatch = findAutoImage(productFiles, slug);
+    if (mainMatch) gallery.push('uploads/products/' + encodeURIComponent(mainMatch));
+  }
+  if (slug) {
+    const extraRe = new RegExp(`^${slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[_-]\\d+\\.(jpe?g|png|webp)$`, 'i');
+    for (const file of productFiles) {
+      if (extraRe.test(file)) {
+        const url = 'uploads/products/' + encodeURIComponent(file);
+        if (!gallery.includes(url)) gallery.push(url);
+      }
+    }
+  }
+  if (gallery.length === 0) {
+    const cid = Number(p.category_id);
+    const idx = cid >= 1 && cid <= 6 ? cid : 0;
+    gallery.push(`assets/images/cat-${idx}.svg`);
+  }
+  return gallery;
+}
+
+function regionImageUrl(r, regionFiles) {
   if (r.image) {
+    if (/^https?:\/\//i.test(r.image)) return r.image;
     const localUpload = path.join(SRC_DIR, 'uploads', 'regions', r.image);
     if (fs.existsSync(localUpload)) return 'uploads/regions/' + encodeURIComponent(r.image);
   }
+  const autoMatch =
+    findAutoImage(regionFiles, slugify(r.region_name)) || findAutoImage(regionFiles, String(r.id));
+  if (autoMatch) return 'uploads/regions/' + encodeURIComponent(autoMatch);
   return 'assets/images/region.svg';
 }
 
@@ -134,7 +182,7 @@ function renderProductCard(p) {
   return `
     <article class="product-card">
       <a class="pc-media" href="${escapeHtml(detail)}">
-        <img src="${escapeHtml(productImageUrl(p))}" alt="${escapeHtml(p.product_name)}" loading="lazy" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'">
+        <img src="${escapeHtml(p.image_url)}" alt="${escapeHtml(p.product_name)}" loading="lazy" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'">
         <span class="pc-cat">${escapeHtml(p.category_name)}</span>
       </a>
       <div class="pc-body">
@@ -234,10 +282,14 @@ function main() {
   const catMap = new Map(rawCategories.map((c) => [Number(c.id), c]));
   const regMap = new Map(rawRegions.map((r) => [Number(r.id), r]));
 
+  const productFiles = listImageFiles(path.join(SRC_DIR, 'uploads', 'products'));
+  const regionFiles = listImageFiles(path.join(SRC_DIR, 'uploads', 'regions'));
+
   const products = rawProducts.map((p, idx) => {
     const id = idx + 1;
     const cid = Number(p.category_id);
     const rid = Number(p.region_id);
+    const gallery = productGallery(p, productFiles);
     return {
       id,
       product_name: p.product_name,
@@ -249,7 +301,8 @@ function main() {
       description: p.description,
       price: Number(p.price),
       image: p.image || null,
-      image_url: productImageUrl(p),
+      image_url: gallery[0],
+      gallery,
       umkm_name: p.umkm_name,
       contact: p.contact || '',
       stock: Number(p.stock || 0),
@@ -273,7 +326,7 @@ function main() {
       region_name: r.region_name,
       description: r.description || '',
       image: r.image || null,
-      image_url: regionImageUrl(r),
+      image_url: regionImageUrl(r, regionFiles),
       total: products.filter((p) => p.region_id === id).length,
     };
   });
@@ -747,6 +800,7 @@ function main() {
     }
     document.title = p.product_name + ' | Jateng Product Hub';
     const order = contactLink(p.contact);
+    const gallery = Array.isArray(p.gallery) && p.gallery.length ? p.gallery : [p.image_url];
     const related = data.products.filter((x) => x.region_id === p.region_id && x.id !== p.id).slice(0, 3);
     root.innerHTML = \`
       <section class="page-head"><div class="container">
@@ -755,7 +809,8 @@ function main() {
       </div></section>
       <section class="section"><div class="container detail">
         <div>
-          <div class="gallery-main"><img id="gallery-main" src="\${esc(p.image_url)}" alt="\${esc(p.product_name)}" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></div>
+          <div class="gallery-main"><img id="gallery-main" src="\${esc(gallery[0])}" alt="\${esc(p.product_name)}" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></div>
+          \${gallery.length > 1 ? \`<div class="thumbs">\${gallery.map((g, i) => \`<button type="button" class="\${i === 0 ? 'active' : ''}" data-src="\${esc(g)}" aria-label="Foto \${i + 1}"><img src="\${esc(g)}" alt="" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></button>\`).join('')}</div>\` : ''}
         </div>
         <div>
           <div class="tags">
@@ -779,6 +834,13 @@ function main() {
         <div class="section-head"><h2>Produk lain dari \${esc(p.region_name)}</h2></div>
         <div class="grid grid-3">\${related.map(renderCard).join('')}</div>
       </div></section>\` : ''}\`;
+    const mainImg = $('#gallery-main');
+    const thumbBtns = root.querySelectorAll('.thumbs button');
+    thumbBtns.forEach((btn) => btn.addEventListener('click', () => {
+      if (mainImg) mainImg.src = btn.dataset.src;
+      thumbBtns.forEach((x) => x.classList.remove('active'));
+      btn.classList.add('active');
+    }));
   };
 })();
 `;
