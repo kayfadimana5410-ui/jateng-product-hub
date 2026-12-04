@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog Produk | Jateng Product Hub</title>
+  <meta name="description" content="Discover the Heritage, Explore the Products of Central Java.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="page-loader" aria-hidden="true"><span class="loader-mark"></span></div>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Jateng Product Hub">
+      <img src="assets/images/favicon.svg" alt="" width="38" height="38">
+      <span class="brand-text">Jateng <b>Product Hub</b></span>
+    </a>
+    <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav">
+      <a href="index.html" class="">Home</a>
+        <a href="catalog.html" class="active">Catalog</a>
+        <a href="regions.html" class="">Regions</a>
+        <a href="about.html" class="">About Us</a>
+      <span class="nav-sep"></span>
+      <a class="btn btn-sm btn-gold" href="catalog.html">Explore Products</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="container">
+  <div class="crumbs"><a href="index.html">Home</a> / Catalog</div>
+  <h1>Katalog Produk</h1><p>Cari berdasarkan nama, kategori, atau daerah asal.</p>
+</div></section>
+<section class="section"><div class="container">
+  <form id="catalog-filter" class="filters" method="get" action="catalog.html">
+    <div><label for="f-q">Cari produk</label><input id="f-q" type="search" name="q" placeholder="Contoh: batik"></div>
+    <div><label for="f-c">Kategori</label><select id="f-c" name="category"><option value="">Semua kategori</option><option value="2">Batik and Textile</option><option value="4">Fashion and Accessories</option><option value="5">Local Agricultural Products</option><option value="1">Traditional Food</option><option value="3">Traditional Handicrafts</option><option value="6">Traditional Souvenirs</option></select></div>
+    <div><label for="f-r">Kabupaten/Kota</label><select id="f-r" name="region"><option value="">Semua daerah</option><option value="15">Banjarnegara</option><option value="8">Banyumas</option><option value="3">Boyolali</option><option value="11">Demak</option><option value="5">Jepara</option><option value="10">Klaten</option><option value="4">Kudus</option><option value="9">Magelang</option><option value="12">Pati</option><option value="6">Pekalongan</option><option value="13">Rembang</option><option value="1">Semarang</option><option value="2">Surakarta (Solo)</option><option value="7">Tegal</option><option value="14">Wonogiri</option><option value="16">Wonosobo</option></select></div>
+    <div><label for="f-s">Urutkan</label><select id="f-s" name="sort">
+      <option value="newest">Terbaru</option>
+      <option value="cheapest">Harga termurah</option>
+      <option value="expensive">Harga termahal</option>
+      <option value="name">Nama A-Z</option>
+    </select></div>
+    <button class="btn btn-dark" type="submit">Terapkan</button>
+  </form>
+  <div id="catalog-results"><p class="result-meta">Memuat produk…</p></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">Jateng Product Hub</p>
+      <p class="footer-tag">Discover the Heritage, Explore the Products of Central Java.</p>
+      <p class="footer-small">Platform katalog produk unggulan dan UMKM dari 35 kabupaten/kota di Jawa Tengah.</p>
+    </div>
+    <div>
+      <p class="footer-h">Jelajah</p>
+      <a href="catalog.html">Katalog Produk</a>
+      <a href="regions.html">Produk per Daerah</a>
+      <a href="about.html">Tentang Kami</a>
+    </div>
+    <div>
+      <p class="footer-h">Kontak</p>
+      <p>Jl. Pemuda No. 1, Semarang, Jawa Tengah</p>
+      <p>halo@jatengproducthub.test</p>
+      <p>+62 24 0000 0000</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">&copy; 2026 Jateng Product Hub. Dibuat untuk mendukung UMKM lokal.</div>
+</footer>
+<div id="toast-root" aria-live="polite"></div>
+<script src="assets/js/static-app.js"></script>
+<script>window.initCatalogPage();</script>
+</body>
+</html>

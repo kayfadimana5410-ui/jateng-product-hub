@@ -1,0 +1,28 @@
+[build]
+  command = "node build-netlify.mjs"
+  publish = "dist"
+
+[[redirects]]
+  from = "/index.php"
+  to = "/index.html"
+  status = 301
+
+[[redirects]]
+  from = "/pages/catalog.php"
+  to = "/catalog.html"
+  status = 301
+
+[[redirects]]
+  from = "/pages/regions.php"
+  to = "/regions.html"
+  status = 301
+
+[[redirects]]
+  from = "/pages/product-detail.php"
+  to = "/product-detail.html"
+  status = 301
+
+[[redirects]]
+  from = "/pages/about.php"
+  to = "/about.html"
+  status = 301
