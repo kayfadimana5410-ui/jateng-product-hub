@@ -710,10 +710,10 @@
       "region_name": "Wonogiri",
       "description": "Kacang mete sangrai dari kebun Wonogiri dengan rasa gurih dan renyah. Dikemas 250 gram tanpa bahan pengawet.",
       "price": 75000,
-      "image": null,
-      "image_url": "assets/images/cat-5.svg",
+      "image": "jambu-mete-wonogiri.jpg",
+      "image_url": "uploads/products/jambu-mete-wonogiri.jpg",
       "gallery": [
-        "assets/images/cat-5.svg"
+        "uploads/products/jambu-mete-wonogiri.jpg"
       ],
       "umkm_name": "Mete Sukses Giriwoyo",
       "contact": "0812-3456-0029",
@@ -729,10 +729,10 @@
       "region_name": "Banjarnegara",
       "description": "Salak pondoh dari lereng Pegunungan Dieng yang manis dan renyah tanpa rasa sepat. Dijual per kilogram.",
       "price": 25000,
-      "image": null,
-      "image_url": "assets/images/cat-5.svg",
+      "image": "salak-banjarnegara.jpg",
+      "image_url": "uploads/products/salak-banjarnegara.jpg",
       "gallery": [
-        "assets/images/cat-5.svg"
+        "uploads/products/salak-banjarnegara.jpg"
       ],
       "umkm_name": "Tani Salak Madukara",
       "contact": "0812-3456-0030",
@@ -748,10 +748,10 @@
       "region_name": "Banjarnegara",
       "description": "Paket siap seduh dawet ayu dengan cendol hijau, santan, dan gula jawa cair. Minuman segar khas Banjarnegara.",
       "price": 22000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "dawet-ayu-banjarnegara.jpg",
+      "image_url": "uploads/products/dawet-ayu-banjarnegara.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/dawet-ayu-banjarnegara.jpg"
       ],
       "umkm_name": "Dawet Ayu Mbok Sri",
       "contact": "0812-3456-0031",
@@ -767,10 +767,10 @@
       "region_name": "Wonosobo",
       "description": "Buah pepaya gunung yang diolah menjadi manisan dalam sirup. Hanya tumbuh di dataran tinggi Dieng dengan aroma yang segar.",
       "price": 30000,
-      "image": null,
-      "image_url": "assets/images/cat-5.svg",
+      "image": "carica-dieng.jpg",
+      "image_url": "uploads/products/carica-dieng.jpg",
       "gallery": [
-        "assets/images/cat-5.svg"
+        "uploads/products/carica-dieng.jpg"
       ],
       "umkm_name": "Carica Dieng Mandiri",
       "contact": "0812-3456-0032",
@@ -786,10 +786,10 @@
       "region_name": "Wonosobo",
       "description": "Paket mie ongklok berkuah kental pati dengan bumbu kacang dan kol. Biasa disantap dengan sate sapi dan tempe kemul.",
       "price": 24000,
-      "image": null,
-      "image_url": "assets/images/cat-1.svg",
+      "image": "mie-ongklok-instan.jpg",
+      "image_url": "uploads/products/mie-ongklok-instan.jpg",
       "gallery": [
-        "assets/images/cat-1.svg"
+        "uploads/products/mie-ongklok-instan.jpg"
       ],
       "umkm_name": "Ongklok Pak Ali",
       "contact": "0812-3456-0033",

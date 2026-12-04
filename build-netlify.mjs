@@ -131,7 +131,7 @@ function listImageFiles(dir) {
 
 function findAutoImage(files, baseSlug) {
   const target = baseSlug.toLowerCase();
-  const match = files.find((name) => name.replace(IMAGE_EXT_RE, '').toLowerCase() === target);
+  const match = files.find((name) => slugify(name.replace(IMAGE_EXT_RE, '')) === target);
   return match || null;
 }
 
@@ -149,9 +149,10 @@ function productGallery(p, productFiles) {
     if (mainMatch) gallery.push('uploads/products/' + encodeURIComponent(mainMatch));
   }
   if (slug) {
-    const extraRe = new RegExp(`^${slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[_-]\\d+\\.(jpe?g|png|webp)$`, 'i');
+    const extraRe = new RegExp(`^${slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}-\\d+$`, 'i');
     for (const file of productFiles) {
-      if (extraRe.test(file)) {
+      const baseSlug = slugify(file.replace(IMAGE_EXT_RE, ''));
+      if (extraRe.test(baseSlug)) {
         const url = 'uploads/products/' + encodeURIComponent(file);
         if (!gallery.includes(url)) gallery.push(url);
       }
